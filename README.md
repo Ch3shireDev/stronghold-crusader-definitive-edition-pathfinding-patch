@@ -1,7 +1,9 @@
 # Formation pathing prototype
 
-An unofficial proof of concept for the fix described in `../FINDINGS.md`. It was built
-for testing on my own copy only and is not distributed anywhere.
+An unofficial proof of concept for the fix described in `FINDINGS.md`.
+
+- Before patch: https://youtu.be/LAxgonG8Cbk
+- After patch: https://youtu.be/74fWuchhcQ8
 
 ## How it works
 
